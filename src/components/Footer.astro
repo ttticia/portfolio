@@ -6,8 +6,8 @@ import { site, withBase } from '../data/site';
   <div class="container footer-inner">
     <ul class="footer-links">
       <li><a href={withBase('/')}>Home</a></li>
-      <li><a href={withBase('/work')}>Work</a></li>
-      <li><a href={withBase('/blog')}>Projects</a></li>
+      <li><a href={withBase('/resume')}>Resume</a></li>
+      <li><a href={withBase('/projects')}>Projects</a></li>
     </ul>
     <ul class="footer-links">
       {Object.values(site.socials).map((s) => (
@@ -16,6 +16,5 @@ import { site, withBase } from '../data/site';
         </li>
       ))}
     </ul>
-    <p>© {new Date().getFullYear()} {site.author.name} · {site.author.location}</p>
   </div>
 </footer>

@@ -17,8 +17,7 @@ const personJsonLd = {
   },
   sameAs: [
     site.socials.github.url,
-    site.socials.linkedin.url,
-    ...(site.socials.instagram ? [site.socials.instagram.url] : []),
+    site.socials.linkedin.url
   ],
   knowsAbout: skillGroups.flatMap((g) => g.skills).slice(0, 8),
 };
