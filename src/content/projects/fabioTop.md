@@ -6,7 +6,7 @@ end: Dec 2026
 tags: [manufacturing, data analysis]
 category: Academic
 description: Leveraged design for manufacturing and statistical analysis for optimization of theoretical 100 piece product manufacturing
-thumbNail: 'public\img\fabio\real_tpu.jpg'
+thumbNail: '/img/fabio/real_tpu.jpg'
 ---
 <div class="highlight">
     <p><strong>Design brief:</strong> Design a SUTD open house gift that costs less than 10SGD per unit assuming total order of 100 units and uses at least 3 different manufacturing processes</p>
